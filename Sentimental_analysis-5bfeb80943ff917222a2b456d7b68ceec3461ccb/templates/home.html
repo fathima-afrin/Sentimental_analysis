@@ -1,0 +1,39 @@
+{% extends 'base.html' %}{% block content %}
+{% if flash_comments and flash_comments|length>0 %}
+<div class="flash-wrapper mb-3"><div class="flash-track" id="flash-track">{% for c in flash_comments %}<span class="flash-item">{{ c }}</span>{% endfor %}</div></div>
+{% endif %}
+
+<div class="text-center mb-4"><h1 class="text-primary">Student Sentiment Portal</h1></div>
+
+<div class="row g-4">
+  {% for sector, info in stats.items() %}
+  <div class="col-md-6">
+    <div class="card h-100 shadow-sm"><div class="card-body">
+      <h5 class="card-title">{{ sector }}</h5>
+      <div style="width:400px;height:200px;margin:auto"><canvas id="chart_{{ sector }}"></canvas></div>
+      <p class="mt-2">Total: {{ info.total }} · Positive: <strong>{{ info.positive }}</strong> · Neutral: <strong>{{ info.neutral }}</strong> · Negative: <strong>{{ info.negative }}</strong></p>
+      <a class="btn btn-primary btn-sm" href="{{ url_for('sector', name=sector.lower()) }}">View</a>
+    </div></div>
+  </div>
+  {% endfor %}
+</div>
+
+<script>
+{% for sector, info in stats.items() %}
+new Chart(document.getElementById('chart_{{ sector }}'), {
+  type: 'doughnut',
+  data: { labels: ['Positive','Neutral','Negative'], datasets:[{ data: [{{ info.positive }}, {{ info.neutral }}, {{ info.negative }}], backgroundColor:['#28a745','#ffc107','#dc3545'] }] },
+  options: { responsive:true, plugins:{ legend:{ display:false } }, scales:{ y:{ beginAtZero:true } } }
+});
+{% endfor %}
+
+// ticker pause on hover/focus
+const track = document.getElementById('flash-track');
+if(track){
+  track.addEventListener('mouseenter', ()=> track.style.animationPlayState='paused');
+  track.addEventListener('mouseleave', ()=> track.style.animationPlayState='running');
+  track.addEventListener('focus', ()=> track.style.animationPlayState='paused');
+  track.addEventListener('blur', ()=> track.style.animationPlayState='running');
+}
+</script>
+{% endblock %}

@@ -1,0 +1,12 @@
+
+body { font-family: 'Poppins', sans-serif; color:#212529; }
+.card { border-radius:10px; }
+.text-primary { color:#004b97 !important; }
+.btn-primary { background: linear-gradient(90deg,#004b97,#00d4ff); border:none; }
+
+.flash-wrapper { overflow: hidden; border-radius: 8px; background: linear-gradient(90deg, rgba(255,255,255,0.95), rgba(250,250,250,0.95)); padding: 10px 14px; box-shadow: 0 6px 18px rgba(0,0,0,0.06); position: relative; }
+.flash-track { display: inline-block; white-space: nowrap; will-change: transform; animation: flash-scroll 24s linear infinite; font-weight: 600; font-size: 0.95rem; color: #004b97; }
+@media (min-width: 1200px) { .flash-track { animation-duration: 32s; } }
+.flash-item { display: inline-block; margin-right: 40px; color: #004b97; }
+@keyframes flash-scroll { 0% { transform: translateX(100%); } 100% { transform: translateX(-100%); } }
+.flash-wrapper:hover .flash-track, .flash-track:focus { animation-play-state: paused; }

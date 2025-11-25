@@ -1,0 +1,5 @@
+Flask>=2.2.5
+Flask-SQLAlchemy>=3.0.3
+pandas>=2.1.2
+numpy>=1.26.1
+nltk>=3.8.1

@@ -1,0 +1,27 @@
+{% extends 'base.html' %}{% block content %}
+<div class="d-flex justify-content-between align-items-center"><div><h2 class="text-primary">{{ sector }} Sector</h2><p class="text-muted">Sentiment breakdown</p></div><a class="btn btn-outline-secondary" href="{{ url_for('home') }}">← Back</a></div>
+<div class="row my-3">
+  <div class="col-lg-8">
+    <div class="card mb-3"><div class="card-body"><h6>Sentiment</h6><div style="width:400px;height:400px;margin:auto"><canvas id="barChart"></canvas></div></div></div>
+    <div class="card"><div class="card-body"><h6>Top Examples</h6>
+      <div class="row">
+        <div class="col-md-4"><h6 class="text-success">Positive</h6><ul>{% for t in analysis.examples.positive %}<li class="text-success">💬 {{ t|truncate(120) }}</li>{% else %}<li class="text-muted">No examples</li>{% endfor %}</ul></div>
+        <div class="col-md-4"><h6 class="text-warning">Neutral</h6><ul>{% for t in analysis.examples.neutral %}<li class="text-muted">🔎 {{ t|truncate(120) }}</li>{% else %}<li class="text-muted">No examples</li>{% endfor %}</ul></div>
+        <div class="col-md-4"><h6 class="text-danger">Negative</h6><ul>{% for t in analysis.examples.negative %}<li class="text-danger">⚠️ {{ t|truncate(120) }}</li>{% else %}<li class="text-muted">No examples</li>{% endfor %}</ul></div>
+      </div>
+    </div></div>
+  </div>
+  <div class="col-lg-4">
+    <div class="card"><div class="card-body text-center"><h6>Summary</h6><p>Total: {{ analysis.total }}</p><p>Positive: <strong>{{ analysis.positive }}</strong></p><p>Neutral: <strong>{{ analysis.neutral }}</strong></p><p>Negative: <strong>{{ analysis.negative }}</strong></p></div></div>
+  </div>
+</div>
+
+<script>
+const data = [{{ analysis.positive }}, {{ analysis.neutral }}, {{ analysis.negative }}];
+new Chart(document.getElementById('barChart'), {
+  type: 'doughnut',
+  data: { labels: ['Positive','Neutral','Negative'], datasets:[{ data: data, backgroundColor:['#28a745','#ffc107','#dc3545'] }] },
+  options: { cutout: '50%', plugins:{ legend:{ display:true, position:'bottom' } } }
+});
+</script>
+{% endblock %}

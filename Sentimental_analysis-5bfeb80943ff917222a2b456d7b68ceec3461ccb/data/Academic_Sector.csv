@@ -1,0 +1,301 @@
+Student ID,Name,Course Name,Feedback,Suggestions,Feedback Rating
+1,Ananya,Data Science,It was a great learning experience through ICT Academy.,Improve course timing flexibility.,4.0
+2,Sanjay,Software Engineering,It was a great learning experience through ICT Academy.,Add more real-world projects.,4.3
+3,Aarav,Cyber Security,The session was okay but could be improved.,Provide updated materials.,3.5
+4,Priya,Cyber Security,Trainers were supportive and knowledgeable.,Include more coding exercises.,4.9
+5,Kiran,MERN Stack,The course was well structured and informative.,Add more real-world projects.,4.9
+6,Vikram,Data Science,The course was well structured and informative.,Provide updated materials.,4.0
+7,Rahul,AI & ML,The faculty explained every concept clearly.,Include more coding exercises.,4.5
+8,Rahul,Data Science,Excellent practical sessions with hands-on examples.,Add more real-world projects.,4.7
+9,Aditya,Data Science,The faculty explained every concept clearly.,Improve course timing flexibility.,4.7
+10,Aarav,MERN Stack,The content lacked practical implementation.,Make classes more interactive.,1.9
+11,Vivek,Software Engineering,Trainer didn’t engage with students properly.,Provide updated materials.,2.0
+12,Aarav,Software Engineering,Excellent practical sessions with hands-on examples.,Add more real-world projects.,4.9
+13,Karthik,Data Science,Trainers were supportive and knowledgeable.,Provide updated materials.,4.6
+14,Raj,Data Science,"Some classes were good, some were lengthy.",Improve course timing flexibility.,2.9
+15,Kiran,Data Science,Trainers were supportive and knowledgeable.,Provide updated materials.,4.3
+16,Aarav,Cyber Security,Assignments were confusing and not explained well.,Provide updated materials.,1.0
+17,Rahul,Cyber Security,It was a great learning experience through ICT Academy.,Provide updated materials.,4.0
+18,Diya,Software Engineering,The faculty explained every concept clearly.,Include more coding exercises.,4.9
+19,Aditya,AI & ML,The session was okay but could be improved.,Add more real-world projects.,2.8
+20,Pooja,AI & ML,The course was well structured and informative.,Make classes more interactive.,4.6
+21,Meera,MERN Stack,It was a great learning experience through ICT Academy.,Make classes more interactive.,4.9
+22,Kiran,AI & ML,"Average content delivery, not too bad.",Improve course timing flexibility.,3.3
+23,Anjali,Software Engineering,The timing was manageable but could be more interactive.,Make classes more interactive.,2.9
+24,Neha,Software Engineering,It was a great learning experience through ICT Academy.,Add more real-world projects.,4.1
+25,Sanjay,Data Science,It was a great learning experience through ICT Academy.,Improve course timing flexibility.,4.6
+26,Sanjay,Data Science,It was a fair learning experience overall.,Provide updated materials.,2.8
+27,Aditya,AI & ML,The course was well structured and informative.,Add more real-world projects.,4.9
+28,Kiran,MERN Stack,Trainers were supportive and knowledgeable.,Provide updated materials.,4.7
+29,Vikram,AI & ML,It was a great learning experience through ICT Academy.,Improve course timing flexibility.,4.3
+30,Rohan,Data Science,Excellent practical sessions with hands-on examples.,Provide updated materials.,4.5
+31,Raj,Data Science,"Average content delivery, not too bad.",Improve course timing flexibility.,2.7
+32,Sneha,AI & ML,The timing was manageable but could be more interactive.,Improve course timing flexibility.,2.5
+33,Vivek,MERN Stack,The faculty explained every concept clearly.,Provide updated materials.,4.7
+34,Aarav,Software Engineering,The faculty explained every concept clearly.,Make classes more interactive.,4.3
+35,Rohan,MERN Stack,The timing was manageable but could be more interactive.,Include more coding exercises.,3.3
+36,Rahul,MERN Stack,The content lacked practical implementation.,Add more real-world projects.,2.0
+37,Karthik,Data Science,Excellent practical sessions with hands-on examples.,Include more coding exercises.,4.2
+38,Divya,Software Engineering,It was a great learning experience through ICT Academy.,Make classes more interactive.,4.9
+39,Kiran,Data Science,The course was well structured and informative.,Improve course timing flexibility.,4.1
+40,Neha,Data Science,Trainer didn’t engage with students properly.,Improve course timing flexibility.,2.2
+41,Priya,Data Science,The course was well structured and informative.,Make classes more interactive.,4.2
+42,Sneha,Data Science,Excellent practical sessions with hands-on examples.,Add more real-world projects.,4.1
+43,Raj,Data Science,Excellent practical sessions with hands-on examples.,Provide updated materials.,4.1
+44,Pooja,Software Engineering,The course was well structured and informative.,Improve course timing flexibility.,4.9
+45,Aditya,AI & ML,The faculty explained every concept clearly.,Make classes more interactive.,4.4
+46,Ananya,MERN Stack,The faculty explained every concept clearly.,Improve course timing flexibility.,4.0
+47,Rohan,AI & ML,It was a great learning experience through ICT Academy.,Improve course timing flexibility.,4.6
+48,Karthik,MERN Stack,Trainers were supportive and knowledgeable.,Include more coding exercises.,4.5
+49,Meera,Cyber Security,Trainers were supportive and knowledgeable.,Improve course timing flexibility.,4.7
+50,Divya,Software Engineering,The timing was manageable but could be more interactive.,Make classes more interactive.,3.9
+51,Isha,MERN Stack,It was a great learning experience through ICT Academy.,Include more coding exercises.,4.9
+52,Aarav,MERN Stack,Excellent practical sessions with hands-on examples.,Make classes more interactive.,4.3
+53,Karthik,Software Engineering,Excellent practical sessions with hands-on examples.,Make classes more interactive.,4.8
+54,Divya,Software Engineering,"Some classes were good, some were lengthy.",Improve course timing flexibility.,2.9
+55,Priya,Cyber Security,The session was boring and hard to follow.,Improve course timing flexibility.,1.3
+56,Vivek,AI & ML,It was a great learning experience through ICT Academy.,Make classes more interactive.,4.4
+57,Vivek,Data Science,It was a fair learning experience overall.,Improve course timing flexibility.,3.9
+58,Anjali,MERN Stack,Trainers were supportive and knowledgeable.,Include more coding exercises.,4.6
+59,Diya,Software Engineering,Trainers were supportive and knowledgeable.,Include more coding exercises.,4.5
+60,Divya,Software Engineering,Excellent practical sessions with hands-on examples.,Include more coding exercises.,4.2
+61,Vikram,Cyber Security,The session was okay but could be improved.,Provide updated materials.,3.5
+62,Pooja,MERN Stack,The course was well structured and informative.,Include more coding exercises.,4.3
+63,Vikram,Cyber Security,Trainers were supportive and knowledgeable.,Improve course timing flexibility.,4.4
+64,Karthik,AI & ML,The session was boring and hard to follow.,Make classes more interactive.,1.9
+65,Kiran,Data Science,The session was boring and hard to follow.,Make classes more interactive.,1.6
+66,Diya,AI & ML,It was a great learning experience through ICT Academy.,Provide updated materials.,4.6
+67,Neha,MERN Stack,"Average content delivery, not too bad.",Include more coding exercises.,2.9
+68,Isha,Software Engineering,It was a great learning experience through ICT Academy.,Provide updated materials.,4.3
+69,Priya,Software Engineering,The session was okay but could be improved.,Add more real-world projects.,2.7
+70,Divya,Data Science,Excellent practical sessions with hands-on examples.,Improve course timing flexibility.,4.8
+71,Neha,MERN Stack,The course was well structured and informative.,Include more coding exercises.,4.3
+72,Rohan,Data Science,The faculty explained every concept clearly.,Include more coding exercises.,4.8
+73,Neha,Cyber Security,Excellent practical sessions with hands-on examples.,Make classes more interactive.,4.8
+74,Sneha,AI & ML,Trainer didn’t engage with students properly.,Improve course timing flexibility.,1.1
+75,Neha,Software Engineering,Excellent practical sessions with hands-on examples.,Make classes more interactive.,4.4
+76,Aarav,Data Science,It was a great learning experience through ICT Academy.,Include more coding exercises.,4.4
+77,Sanjay,AI & ML,"Average content delivery, not too bad.",Provide updated materials.,3.5
+78,Rohan,AI & ML,The timing was manageable but could be more interactive.,Make classes more interactive.,3.4
+79,Vikram,MERN Stack,The faculty explained every concept clearly.,Make classes more interactive.,4.7
+80,Sneha,AI & ML,Trainers were supportive and knowledgeable.,Make classes more interactive.,4.5
+81,Neha,Software Engineering,The faculty explained every concept clearly.,Provide updated materials.,4.9
+82,Isha,Software Engineering,The timing was manageable but could be more interactive.,Improve course timing flexibility.,3.3
+83,Priya,MERN Stack,"Average content delivery, not too bad.",Add more real-world projects.,3.1
+84,Priya,AI & ML,It was a fair learning experience overall.,Improve course timing flexibility.,2.8
+85,Meera,MERN Stack,"Some classes were good, some were lengthy.",Add more real-world projects.,3.8
+86,Kiran,MERN Stack,Trainers were supportive and knowledgeable.,Include more coding exercises.,4.4
+87,Isha,AI & ML,The timing was manageable but could be more interactive.,Include more coding exercises.,3.6
+88,Rohan,MERN Stack,The course was well structured and informative.,Include more coding exercises.,5.0
+89,Sneha,MERN Stack,The faculty explained every concept clearly.,Make classes more interactive.,4.7
+90,Isha,MERN Stack,Assignments were confusing and not explained well.,Provide updated materials.,2.2
+91,Vivek,Data Science,Excellent practical sessions with hands-on examples.,Provide updated materials.,4.6
+92,Isha,AI & ML,Trainers were supportive and knowledgeable.,Add more real-world projects.,4.0
+93,Rohan,Software Engineering,It was a great learning experience through ICT Academy.,Add more real-world projects.,4.8
+94,Karthik,Cyber Security,It was a great learning experience through ICT Academy.,Make classes more interactive.,4.4
+95,Divya,Data Science,The faculty explained every concept clearly.,Provide updated materials.,4.6
+96,Anjali,MERN Stack,The faculty explained every concept clearly.,Improve course timing flexibility.,4.9
+97,Rohan,AI & ML,It was a great learning experience through ICT Academy.,Include more coding exercises.,4.6
+98,Divya,Data Science,Trainers were supportive and knowledgeable.,Improve course timing flexibility.,4.8
+99,Aarav,Software Engineering,The course was well structured and informative.,Include more coding exercises.,4.4
+100,Aarav,Data Science,It was a great learning experience through ICT Academy.,Improve course timing flexibility.,4.7
+101,Rohan,Data Science,The course was well structured and informative.,Provide updated materials.,4.2
+102,Sanjay,Software Engineering,Excellent practical sessions with hands-on examples.,Add more real-world projects.,4.2
+103,Priya,Software Engineering,The session was okay but could be improved.,Provide updated materials.,3.2
+104,Pooja,Data Science,"Average content delivery, not too bad.",Provide updated materials.,3.3
+105,Sneha,AI & ML,Trainers were supportive and knowledgeable.,Provide updated materials.,4.4
+106,Vikram,AI & ML,The faculty explained every concept clearly.,Include more coding exercises.,4.6
+107,Karthik,Data Science,"Some classes were good, some were lengthy.",Provide updated materials.,2.6
+108,Raj,Cyber Security,Trainers were supportive and knowledgeable.,Provide updated materials.,4.4
+109,Rohan,MERN Stack,The faculty explained every concept clearly.,Make classes more interactive.,4.1
+110,Sneha,Cyber Security,Trainer didn’t engage with students properly.,Make classes more interactive.,1.7
+111,Rohan,Data Science,Excellent practical sessions with hands-on examples.,Make classes more interactive.,4.9
+112,Priya,Data Science,The session was okay but could be improved.,Provide updated materials.,3.5
+113,Aarav,Cyber Security,Assignments were confusing and not explained well.,Improve course timing flexibility.,2.0
+114,Aditya,AI & ML,The course was well structured and informative.,Make classes more interactive.,4.2
+115,Priya,Software Engineering,The content lacked practical implementation.,Include more coding exercises.,1.3
+116,Priya,Data Science,Trainers were supportive and knowledgeable.,Include more coding exercises.,4.2
+117,Aarav,Software Engineering,The materials were outdated and unclear.,Add more real-world projects.,1.2
+118,Neha,Data Science,"Some classes were good, some were lengthy.",Make classes more interactive.,3.9
+119,Raj,Data Science,Trainers were supportive and knowledgeable.,Include more coding exercises.,4.3
+120,Raj,Software Engineering,The course was well structured and informative.,Make classes more interactive.,4.8
+121,Rohan,Software Engineering,Trainers were supportive and knowledgeable.,Include more coding exercises.,4.3
+122,Sneha,AI & ML,Trainers were supportive and knowledgeable.,Provide updated materials.,4.6
+123,Karthik,Software Engineering,Excellent practical sessions with hands-on examples.,Improve course timing flexibility.,4.6
+124,Rahul,Data Science,The materials were outdated and unclear.,Add more real-world projects.,1.4
+125,Vivek,AI & ML,The timing was manageable but could be more interactive.,Provide updated materials.,3.4
+126,Sanjay,MERN Stack,The materials were outdated and unclear.,Include more coding exercises.,1.8
+127,Kiran,Data Science,The course was well structured and informative.,Include more coding exercises.,4.5
+128,Karthik,MERN Stack,Excellent practical sessions with hands-on examples.,Provide updated materials.,4.5
+129,Rohan,MERN Stack,The course was well structured and informative.,Improve course timing flexibility.,5.0
+130,Kiran,Cyber Security,"Some classes were good, some were lengthy.",Include more coding exercises.,3.9
+131,Kiran,Data Science,Excellent practical sessions with hands-on examples.,Include more coding exercises.,4.7
+132,Rohan,Data Science,Trainer didn’t engage with students properly.,Add more real-world projects.,2.1
+133,Aditya,Cyber Security,The faculty explained every concept clearly.,Include more coding exercises.,4.9
+134,Pooja,Data Science,It was a fair learning experience overall.,Improve course timing flexibility.,3.9
+135,Priya,MERN Stack,The session was boring and hard to follow.,Make classes more interactive.,2.0
+136,Divya,Data Science,Excellent practical sessions with hands-on examples.,Include more coding exercises.,4.9
+137,Sanjay,Software Engineering,Excellent practical sessions with hands-on examples.,Make classes more interactive.,4.3
+138,Sneha,MERN Stack,"Some classes were good, some were lengthy.",Provide updated materials.,3.4
+139,Pooja,Software Engineering,The session was okay but could be improved.,Make classes more interactive.,3.5
+140,Ananya,Cyber Security,Trainers were supportive and knowledgeable.,Make classes more interactive.,4.4
+141,Meera,AI & ML,The timing was manageable but could be more interactive.,Improve course timing flexibility.,3.0
+142,Sneha,MERN Stack,It was a great learning experience through ICT Academy.,Add more real-world projects.,4.5
+143,Kiran,MERN Stack,Trainers were supportive and knowledgeable.,Include more coding exercises.,4.1
+144,Vivek,MERN Stack,The course was well structured and informative.,Make classes more interactive.,4.4
+145,Rohan,MERN Stack,Trainers were supportive and knowledgeable.,Add more real-world projects.,4.6
+146,Vikram,MERN Stack,The course was well structured and informative.,Make classes more interactive.,4.8
+147,Divya,Cyber Security,Trainers were supportive and knowledgeable.,Improve course timing flexibility.,4.3
+148,Isha,Software Engineering,Trainers were supportive and knowledgeable.,Include more coding exercises.,4.1
+149,Vivek,Software Engineering,Trainers were supportive and knowledgeable.,Make classes more interactive.,4.7
+150,Raj,Data Science,The faculty explained every concept clearly.,Improve course timing flexibility.,4.7
+151,Karthik,Software Engineering,Assignments were confusing and not explained well.,Include more coding exercises.,1.0
+152,Rohan,Cyber Security,"Average content delivery, not too bad.",Make classes more interactive.,2.9
+153,Ananya,Software Engineering,The faculty explained every concept clearly.,Improve course timing flexibility.,4.0
+154,Raj,Data Science,The course was well structured and informative.,Make classes more interactive.,4.5
+155,Isha,MERN Stack,Trainer didn’t engage with students properly.,Include more coding exercises.,1.9
+156,Raj,MERN Stack,"Average content delivery, not too bad.",Provide updated materials.,2.6
+157,Divya,Cyber Security,Excellent practical sessions with hands-on examples.,Improve course timing flexibility.,4.2
+158,Rahul,AI & ML,The timing was manageable but could be more interactive.,Add more real-world projects.,3.3
+159,Raj,Cyber Security,The content lacked practical implementation.,Provide updated materials.,1.8
+160,Vikram,Software Engineering,Excellent practical sessions with hands-on examples.,Improve course timing flexibility.,4.8
+161,Rahul,MERN Stack,"Some classes were good, some were lengthy.",Add more real-world projects.,3.0
+162,Kiran,Cyber Security,Trainers were supportive and knowledgeable.,Provide updated materials.,4.4
+163,Karthik,AI & ML,It was a great learning experience through ICT Academy.,Make classes more interactive.,4.6
+164,Rahul,MERN Stack,Trainers were supportive and knowledgeable.,Make classes more interactive.,4.3
+165,Divya,Data Science,It was a great learning experience through ICT Academy.,Include more coding exercises.,5.0
+166,Karthik,Cyber Security,The content lacked practical implementation.,Add more real-world projects.,1.5
+167,Neha,AI & ML,The course was well structured and informative.,Add more real-world projects.,5.0
+168,Isha,Software Engineering,It was a great learning experience through ICT Academy.,Add more real-world projects.,4.9
+169,Rohan,MERN Stack,It was a great learning experience through ICT Academy.,Improve course timing flexibility.,4.4
+170,Vivek,Cyber Security,The faculty explained every concept clearly.,Provide updated materials.,4.9
+171,Meera,MERN Stack,The course was well structured and informative.,Improve course timing flexibility.,4.6
+172,Meera,Cyber Security,Trainers were supportive and knowledgeable.,Add more real-world projects.,4.2
+173,Raj,MERN Stack,The timing was manageable but could be more interactive.,Provide updated materials.,3.0
+174,Aditya,AI & ML,Excellent practical sessions with hands-on examples.,Include more coding exercises.,4.3
+175,Divya,Cyber Security,Trainers were supportive and knowledgeable.,Make classes more interactive.,4.5
+176,Kiran,AI & ML,Excellent practical sessions with hands-on examples.,Provide updated materials.,4.3
+177,Diya,Data Science,Trainer didn’t engage with students properly.,Add more real-world projects.,1.5
+178,Divya,AI & ML,Excellent practical sessions with hands-on examples.,Add more real-world projects.,4.8
+179,Karthik,AI & ML,It was a great learning experience through ICT Academy.,Make classes more interactive.,4.2
+180,Ananya,Data Science,It was a great learning experience through ICT Academy.,Add more real-world projects.,4.8
+181,Raj,Data Science,"Average content delivery, not too bad.",Include more coding exercises.,3.4
+182,Rahul,MERN Stack,The timing was manageable but could be more interactive.,Make classes more interactive.,2.7
+183,Karthik,Software Engineering,The course was well structured and informative.,Add more real-world projects.,4.1
+184,Pooja,Data Science,The faculty explained every concept clearly.,Add more real-world projects.,4.8
+185,Divya,Software Engineering,Excellent practical sessions with hands-on examples.,Include more coding exercises.,4.2
+186,Anjali,Cyber Security,The timing was manageable but could be more interactive.,Make classes more interactive.,3.5
+187,Pooja,Software Engineering,Trainers were supportive and knowledgeable.,Add more real-world projects.,4.8
+188,Raj,AI & ML,Trainers were supportive and knowledgeable.,Make classes more interactive.,4.6
+189,Rohan,Data Science,Trainers were supportive and knowledgeable.,Improve course timing flexibility.,4.9
+190,Kiran,Data Science,It was a great learning experience through ICT Academy.,Make classes more interactive.,4.5
+191,Rohan,MERN Stack,It was a great learning experience through ICT Academy.,Include more coding exercises.,4.8
+192,Karthik,AI & ML,The session was boring and hard to follow.,Add more real-world projects.,1.4
+193,Karthik,Software Engineering,Excellent practical sessions with hands-on examples.,Add more real-world projects.,4.5
+194,Neha,AI & ML,The faculty explained every concept clearly.,Make classes more interactive.,5.0
+195,Meera,Data Science,The course was well structured and informative.,Provide updated materials.,4.3
+196,Diya,Software Engineering,The faculty explained every concept clearly.,Include more coding exercises.,4.5
+197,Isha,Data Science,"Some classes were good, some were lengthy.",Improve course timing flexibility.,3.0
+198,Isha,Data Science,The faculty explained every concept clearly.,Add more real-world projects.,4.3
+199,Pooja,MERN Stack,It was a great learning experience through ICT Academy.,Provide updated materials.,4.7
+200,Diya,Cyber Security,The course was well structured and informative.,Make classes more interactive.,4.2
+201,Diya,MERN Stack,Assignments were confusing and not explained well.,Include more coding exercises.,2.1
+202,Neha,Cyber Security,Trainers were supportive and knowledgeable.,Add more real-world projects.,4.8
+203,Neha,MERN Stack,The timing was manageable but could be more interactive.,Improve course timing flexibility.,3.2
+204,Rohan,Software Engineering,The faculty explained every concept clearly.,Add more real-world projects.,4.2
+205,Rahul,MERN Stack,Excellent practical sessions with hands-on examples.,Add more real-world projects.,4.6
+206,Priya,MERN Stack,Excellent practical sessions with hands-on examples.,Make classes more interactive.,4.0
+207,Karthik,Software Engineering,It was a great learning experience through ICT Academy.,Make classes more interactive.,5.0
+208,Karthik,Data Science,"Some classes were good, some were lengthy.",Improve course timing flexibility.,3.8
+209,Kiran,Cyber Security,The materials were outdated and unclear.,Provide updated materials.,1.3
+210,Kiran,Cyber Security,Trainers were supportive and knowledgeable.,Make classes more interactive.,4.8
+211,Anjali,AI & ML,The course was well structured and informative.,Add more real-world projects.,4.3
+212,Sneha,MERN Stack,Trainers were supportive and knowledgeable.,Provide updated materials.,4.6
+213,Raj,Software Engineering,Assignments were confusing and not explained well.,Improve course timing flexibility.,1.8
+214,Isha,AI & ML,It was a fair learning experience overall.,Make classes more interactive.,3.5
+215,Kiran,Software Engineering,It was a great learning experience through ICT Academy.,Add more real-world projects.,4.4
+216,Rahul,AI & ML,The course was well structured and informative.,Add more real-world projects.,4.1
+217,Rohan,MERN Stack,It was a great learning experience through ICT Academy.,Include more coding exercises.,4.1
+218,Divya,AI & ML,Trainers were supportive and knowledgeable.,Improve course timing flexibility.,4.8
+219,Pooja,AI & ML,Excellent practical sessions with hands-on examples.,Provide updated materials.,4.7
+220,Ananya,AI & ML,Excellent practical sessions with hands-on examples.,Improve course timing flexibility.,4.1
+221,Aarav,AI & ML,It was a great learning experience through ICT Academy.,Improve course timing flexibility.,4.2
+222,Vivek,MERN Stack,It was a great learning experience through ICT Academy.,Provide updated materials.,4.6
+223,Aditya,MERN Stack,"Average content delivery, not too bad.",Include more coding exercises.,2.9
+224,Aditya,MERN Stack,"Some classes were good, some were lengthy.",Provide updated materials.,3.3
+225,Rohan,MERN Stack,The session was okay but could be improved.,Make classes more interactive.,3.9
+226,Meera,MERN Stack,It was a great learning experience through ICT Academy.,Make classes more interactive.,4.8
+227,Priya,Software Engineering,The faculty explained every concept clearly.,Provide updated materials.,4.6
+228,Kiran,Software Engineering,Trainers were supportive and knowledgeable.,Provide updated materials.,4.1
+229,Vivek,Data Science,Excellent practical sessions with hands-on examples.,Include more coding exercises.,4.8
+230,Diya,MERN Stack,Assignments were confusing and not explained well.,Make classes more interactive.,2.1
+231,Sanjay,Data Science,The materials were outdated and unclear.,Provide updated materials.,1.1
+232,Rohan,Cyber Security,The course was well structured and informative.,Provide updated materials.,4.9
+233,Vivek,Data Science,Trainers were supportive and knowledgeable.,Improve course timing flexibility.,4.9
+234,Raj,AI & ML,It was a great learning experience through ICT Academy.,Include more coding exercises.,4.2
+235,Aditya,AI & ML,The content lacked practical implementation.,Provide updated materials.,1.1
+236,Ananya,Software Engineering,The course was well structured and informative.,Provide updated materials.,4.1
+237,Divya,Software Engineering,The course was well structured and informative.,Provide updated materials.,4.1
+238,Anjali,Data Science,The faculty explained every concept clearly.,Provide updated materials.,4.2
+239,Divya,Data Science,It was a great learning experience through ICT Academy.,Make classes more interactive.,4.1
+240,Rohan,Software Engineering,Trainers were supportive and knowledgeable.,Provide updated materials.,4.3
+241,Ananya,Data Science,Assignments were confusing and not explained well.,Add more real-world projects.,1.0
+242,Aarav,Cyber Security,The course was well structured and informative.,Make classes more interactive.,4.4
+243,Raj,Data Science,Trainer didn’t engage with students properly.,Make classes more interactive.,1.4
+244,Ananya,Data Science,The faculty explained every concept clearly.,Make classes more interactive.,4.8
+245,Vikram,Software Engineering,"Some classes were good, some were lengthy.",Add more real-world projects.,3.8
+246,Isha,MERN Stack,The course was well structured and informative.,Add more real-world projects.,4.1
+247,Pooja,MERN Stack,"Some classes were good, some were lengthy.",Provide updated materials.,2.8
+248,Ananya,Cyber Security,The session was okay but could be improved.,Provide updated materials.,3.4
+249,Meera,Data Science,The faculty explained every concept clearly.,Provide updated materials.,4.7
+250,Sanjay,Data Science,The materials were outdated and unclear.,Provide updated materials.,1.9
+251,Neha,AI & ML,Excellent practical sessions with hands-on examples.,Provide updated materials.,4.8
+252,Aditya,AI & ML,The course was well structured and informative.,Include more coding exercises.,4.1
+253,Priya,Software Engineering,"Average content delivery, not too bad.",Make classes more interactive.,3.1
+254,Meera,Data Science,"Some classes were good, some were lengthy.",Provide updated materials.,3.4
+255,Rohan,MERN Stack,Assignments were confusing and not explained well.,Include more coding exercises.,1.9
+256,Diya,AI & ML,It was a great learning experience through ICT Academy.,Provide updated materials.,4.9
+257,Aarav,Software Engineering,It was a great learning experience through ICT Academy.,Add more real-world projects.,4.7
+258,Vikram,Data Science,The timing was manageable but could be more interactive.,Improve course timing flexibility.,3.8
+259,Anjali,MERN Stack,"Average content delivery, not too bad.",Improve course timing flexibility.,2.7
+260,Priya,Data Science,The content lacked practical implementation.,Provide updated materials.,2.2
+261,Rahul,Cyber Security,It was a great learning experience through ICT Academy.,Include more coding exercises.,4.4
+262,Karthik,Cyber Security,Excellent practical sessions with hands-on examples.,Include more coding exercises.,4.7
+263,Vikram,AI & ML,Excellent practical sessions with hands-on examples.,Add more real-world projects.,4.3
+264,Sanjay,Software Engineering,Trainers were supportive and knowledgeable.,Provide updated materials.,4.2
+265,Rohan,Data Science,It was a fair learning experience overall.,Include more coding exercises.,2.7
+266,Aditya,Data Science,The timing was manageable but could be more interactive.,Include more coding exercises.,2.5
+267,Diya,AI & ML,It was a fair learning experience overall.,Add more real-world projects.,3.2
+268,Meera,Data Science,The session was okay but could be improved.,Make classes more interactive.,3.6
+269,Rahul,Cyber Security,The materials were outdated and unclear.,Add more real-world projects.,2.0
+270,Sanjay,Data Science,"Average content delivery, not too bad.",Add more real-world projects.,2.8
+271,Aditya,MERN Stack,The faculty explained every concept clearly.,Add more real-world projects.,4.8
+272,Vivek,Software Engineering,The timing was manageable but could be more interactive.,Make classes more interactive.,3.9
+273,Pooja,Cyber Security,The faculty explained every concept clearly.,Include more coding exercises.,4.2
+274,Anjali,Cyber Security,Trainers were supportive and knowledgeable.,Include more coding exercises.,4.9
+275,Vikram,Cyber Security,Excellent practical sessions with hands-on examples.,Add more real-world projects.,4.2
+276,Rohan,Cyber Security,It was a fair learning experience overall.,Provide updated materials.,2.9
+277,Raj,Cyber Security,The session was okay but could be improved.,Improve course timing flexibility.,2.8
+278,Aditya,MERN Stack,Trainers were supportive and knowledgeable.,Make classes more interactive.,4.4
+279,Neha,Cyber Security,It was a fair learning experience overall.,Include more coding exercises.,3.2
+280,Rahul,MERN Stack,Excellent practical sessions with hands-on examples.,Include more coding exercises.,4.2
+281,Aditya,Software Engineering,Trainers were supportive and knowledgeable.,Make classes more interactive.,4.1
+282,Vikram,MERN Stack,The timing was manageable but could be more interactive.,Provide updated materials.,2.5
+283,Anjali,MERN Stack,Trainers were supportive and knowledgeable.,Improve course timing flexibility.,4.3
+284,Kiran,Data Science,It was a great learning experience through ICT Academy.,Improve course timing flexibility.,4.9
+285,Sanjay,AI & ML,It was a great learning experience through ICT Academy.,Improve course timing flexibility.,5.0
+286,Ananya,AI & ML,The session was okay but could be improved.,Improve course timing flexibility.,3.6
+287,Meera,Cyber Security,The content lacked practical implementation.,Add more real-world projects.,1.1
+288,Diya,AI & ML,Trainer didn’t engage with students properly.,Improve course timing flexibility.,2.0
+289,Rahul,Cyber Security,The content lacked practical implementation.,Provide updated materials.,1.9
+290,Isha,AI & ML,Assignments were confusing and not explained well.,Provide updated materials.,1.9
+291,Pooja,MERN Stack,The course was well structured and informative.,Include more coding exercises.,4.1
+292,Sanjay,Data Science,"Some classes were good, some were lengthy.",Add more real-world projects.,3.3
+293,Raj,Data Science,The session was boring and hard to follow.,Provide updated materials.,1.9
+294,Neha,AI & ML,Trainers were supportive and knowledgeable.,Improve course timing flexibility.,5.0
+295,Rahul,Cyber Security,Excellent practical sessions with hands-on examples.,Make classes more interactive.,4.1
+296,Kiran,Cyber Security,Trainer didn’t engage with students properly.,Make classes more interactive.,1.8
+297,Ananya,Data Science,"Average content delivery, not too bad.",Add more real-world projects.,2.5
+298,Isha,MERN Stack,Excellent practical sessions with hands-on examples.,Provide updated materials.,4.9
+299,Rohan,Cyber Security,Excellent practical sessions with hands-on examples.,Add more real-world projects.,4.8
+300,Rohan,Data Science,It was a fair learning experience overall.,Provide updated materials.,3.2

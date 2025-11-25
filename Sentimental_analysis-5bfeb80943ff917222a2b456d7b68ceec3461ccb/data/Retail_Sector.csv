@@ -1,0 +1,151 @@
+Student ID,Name,Course Name,Feedback,Suggestions,Feedback rating,Trainer_Sentiment,Infrastructure_Sentiment,Course_Content_Sentiment,Student_Experience_Sentiment,Overall_Sentiment,Sector
+R001,Sneha,Retail Management,Trainer was fine but some topics were rushed. Course was okay but could include more hands-on work.,Improve lab facilities.,3,Positive,Neutral,Neutral,Positive,Neutral,Retail
+R002,Aarav,CRM for Retail,Trainer was fine but some topics were rushed. Course was okay but could include more hands-on work.,Improve lab facilities.,3,Negative,Neutral,Neutral,Neutral,Neutral,Retail
+R003,Aarav,Retail Management,Training was decent though labs were sometimes unavailable. Materials were satisfactory.,Include updated examples.,3,Neutral,Neutral,Neutral,Neutral,Neutral,Retail
+R004,Nisha,E-Commerce,Trainer skipped important topics and wasn’t interactive. Labs were not working properly.,Provide more real case studies.,2,Negative,Negative,Negative,Negative,Negative,Retail
+R005,Sanjay,CRM for Retail,Material was outdated and there was very little practical exposure. Infrastructure needs improvement.,Provide more real case studies.,2,Negative,Negative,Negative,Neutral,Negative,Retail
+R006,Gaurav,Retail Management,Trainer explained well but session timings were not consistent. Average experience overall.,Provide more real case studies.,3,Neutral,Neutral,Neutral,Neutral,Neutral,Retail
+R007,Aditi,Customer Analytics,Trainer skipped important topics and wasn’t interactive. Labs were not working properly.,Include updated examples.,2,Negative,Negative,Negative,Negative,Negative,Retail
+R008,Rashmi,CRM for Retail,Trainer guided us patiently through each module. Classroom environment and materials were excellent.,Add more live projects.,4,Positive,Positive,Positive,Positive,Positive,Retail
+R009,Abhinav,Customer Analytics,Trainer skipped important topics and wasn’t interactive. Labs were not working properly.,Include updated examples.,1,Negative,Negative,Negative,Negative,Negative,Retail
+R010,Abhinav,Retail Management,Material was outdated and there was very little practical exposure. Infrastructure needs improvement.,Include updated examples.,2,Negative,Negative,Negative,Negative,Negative,Retail
+R011,Meera,CRM for Retail,Trainer skipped important topics and wasn’t interactive. Labs were not working properly.,Include updated examples.,2,Negative,Neutral,Negative,Negative,Negative,Retail
+R012,Vivek,Retail Management,Material was outdated and there was very little practical exposure. Infrastructure needs improvement.,Make sessions more interactive.,1,Neutral,Negative,Negative,Negative,Negative,Retail
+R013,Nisha,Customer Analytics,Training was decent though labs were sometimes unavailable. Materials were satisfactory.,Provide more real case studies.,3,Neutral,Neutral,Neutral,Neutral,Neutral,Retail
+R014,Aditi,Retail Management,Material was outdated and there was very little practical exposure. Infrastructure needs improvement.,Make sessions more interactive.,2,Negative,Negative,Negative,Negative,Negative,Retail
+R015,Priya,Retail Management,Trainer skipped important topics and wasn’t interactive. Labs were not working properly.,Improve lab facilities.,1,Negative,Negative,Neutral,Neutral,Negative,Retail
+R016,Neha,CRM for Retail,Content was fine but lacked real-world examples. Infrastructure was neither bad nor great.,Make sessions more interactive.,3,Negative,Negative,Neutral,Positive,Neutral,Retail
+R017,Aditi,Customer Analytics,Faculty was knowledgeable and made complex topics easy to understand. Labs were good only and staff were supportive.,Provide more real case studies.,5,Neutral,Positive,Positive,Positive,Positive,Retail
+R018,Vivek,Retail Management,Material was outdated and there was very little practical exposure. Infrastructure needs improvement.,Provide more real case studies.,1,Negative,Negative,Negative,Negative,Negative,Retail
+R019,Aarav,Customer Analytics,Material was outdated and there was very little practical exposure. Infrastructure needs improvement.,Make sessions more interactive.,2,Neutral,Negative,Negative,Negative,Negative,Retail
+R020,Rahul,Customer Analytics,Trainer skipped important topics and wasn’t interactive. Labs were not working properly.,Improve lab facilities.,2,Neutral,Neutral,Neutral,Negative,Negative,Retail
+R021,Rahul,Retail Management,Training was decent though labs were sometimes unavailable. Materials were satisfactory.,Provide more real case studies.,3,Neutral,Neutral,Neutral,Neutral,Neutral,Retail
+R022,Sanjay,CRM for Retail,Faculty was knowledgeable and made complex topics easy to understand. Labs were good only and staff were supportive.,Make sessions more interactive.,5,Neutral,Positive,Positive,Positive,Positive,Retail
+R023,Kiran,CRM for Retail,Trainer was not engaging and course felt boring. Many sessions got cancelled.,Improve lab facilities.,2,Negative,Neutral,Negative,Negative,Negative,Retail
+R024,Gaurav,Digital Sales Enablement,Material was outdated and there was very little practical exposure. Infrastructure needs improvement.,Add more live projects.,1,Negative,Negative,Neutral,Negative,Negative,Retail
+R025,Rahul,CRM for Retail,Training was decent though labs were sometimes unavailable. Materials were satisfactory.,Add more live projects.,3,Neutral,Neutral,Neutral,Negative,Neutral,Retail
+R026,Kiran,E-Commerce,Trainer was very cooperative and explained all concepts clearly. Labs were well maintained and sessions were interactive.,Provide more real case studies.,5,Positive,Positive,Positive,Positive,Positive,Retail
+R027,Rashmi,Digital Sales Enablement,Trainer guided us patiently through each module. Classroom environment and materials were excellent.,Improve lab facilities.,5,Positive,Positive,Positive,Positive,Positive,Retail
+R028,Priya,E-Commerce,Material was outdated and there was very little practical exposure. Infrastructure needs improvement.,Include updated examples.,2,Negative,Negative,Negative,Negative,Negative,Retail
+R029,Vivek,CRM for Retail,Trainer skipped important topics and wasn’t interactive. Labs were not working properly.,Include updated examples.,1,Negative,Negative,Negative,Negative,Negative,Retail
+R030,Gaurav,Retail Management,Great experience overall. The content was updated and trainers encouraged practical projects.,Improve lab facilities.,5,Neutral,Neutral,Positive,Neutral,Positive,Retail
+R031,Priya,Retail Management,Trainer explained well but session timings were not consistent. Average experience overall.,Add more live projects.,3,Neutral,Neutral,Negative,Neutral,Neutral,Retail
+R032,Anil,Customer Analytics,Course was not properly organized and systems failed frequently during labs.,Make sessions more interactive.,2,Negative,Negative,Neutral,Negative,Negative,Retail
+R033,Priya,CRM for Retail,Great experience overall. The content was updated and trainers encouraged practical projects.,Improve lab facilities.,5,Positive,Positive,Positive,Positive,Positive,Retail
+R034,Sanjay,Digital Sales Enablement,Trainer was not engaging and course felt boring. Many sessions got cancelled.,Make sessions more interactive.,2,Negative,Negative,Neutral,Negative,Negative,Retail
+R035,Neha,E-Commerce,Trainer skipped important topics and wasn’t interactive. Labs were not working properly.,Make sessions more interactive.,2,Neutral,Negative,Negative,Negative,Negative,Retail
+R036,Aditi,Digital Sales Enablement,Course was not properly organized and systems failed frequently during labs.,Improve lab facilities.,1,Neutral,Negative,Negative,Negative,Negative,Retail
+R037,Gaurav,CRM for Retail,Trainer skipped important topics and wasn’t interactive. Labs were not working properly.,Improve lab facilities.,2,Neutral,Negative,Negative,Negative,Negative,Retail
+R038,Kavya,CRM for Retail,Trainer skipped important topics and wasn’t interactive. Labs were not working properly.,Improve lab facilities.,2,Neutral,Negative,Negative,Negative,Negative,Retail
+R039,Divya,Customer Analytics,Great experience overall. The content was updated and trainers encouraged practical projects.,Provide more real case studies.,4,Neutral,Positive,Neutral,Positive,Positive,Retail
+R040,Vivek,Retail Management,Trainer was not engaging and course felt boring. Many sessions got cancelled.,Add more live projects.,1,Negative,Negative,Neutral,Negative,Negative,Retail
+R041,Priya,Digital Sales Enablement,Course was not properly organized and systems failed frequently during labs.,Make sessions more interactive.,1,Negative,Negative,Negative,Negative,Negative,Retail
+R042,Rohan,E-Commerce,Training was decent though labs were sometimes unavailable. Materials were satisfactory.,Add more live projects.,3,Negative,Neutral,Neutral,Positive,Neutral,Retail
+R043,Abhinav,E-Commerce,Trainer skipped important topics and wasn’t interactive. Labs were not working properly.,Provide more real case studies.,1,Negative,Negative,Negative,Negative,Negative,Retail
+R044,Anil,E-Commerce,Great experience overall. The content was updated and trainers encouraged practical projects.,Improve lab facilities.,4,Positive,Positive,Positive,Positive,Positive,Retail
+R045,Vivek,Customer Analytics,Faculty was knowledgeable and made complex topics easy to understand. Labs were good only and staff were supportive.,Add more live projects.,4,Positive,Positive,Positive,Positive,Positive,Retail
+R046,Neha,CRM for Retail,Trainer skipped important topics and wasn’t interactive. Labs were not working properly.,Add more live projects.,1,Negative,Negative,Negative,Negative,Negative,Retail
+R047,Rahul,CRM for Retail,Trainer was not engaging and course felt boring. Many sessions got cancelled.,Improve lab facilities.,1,Neutral,Negative,Negative,Neutral,Negative,Retail
+R048,Gaurav,Retail Management,Trainer skipped important topics and wasn’t interactive. Labs were not working properly.,Provide more real case studies.,2,Negative,Negative,Negative,Negative,Negative,Retail
+R049,Rohan,Customer Analytics,Trainer was fine but some topics were rushed. Course was okay but could include more hands-on work.,Add more live projects.,3,Neutral,Positive,Negative,Negative,Neutral,Retail
+R050,Priya,E-Commerce,Content was fine but lacked real-world examples. Infrastructure was neither bad nor great.,Make sessions more interactive.,3,Neutral,Positive,Neutral,Positive,Neutral,Retail
+R051,Isha,E-Commerce,Trainer was not engaging and course felt boring. Many sessions got cancelled.,Add more live projects.,2,Negative,Negative,Negative,Negative,Negative,Retail
+R052,Kavya,Customer Analytics,Material was outdated and there was very little practical exposure. Infrastructure needs improvement.,Add more live projects.,2,Negative,Negative,Negative,Neutral,Negative,Retail
+R053,Vivek,CRM for Retail,Course was not properly organized and systems failed frequently during labs.,Improve lab facilities.,2,Negative,Negative,Negative,Negative,Negative,Retail
+R054,Sneha,Retail Management,Trainer skipped important topics and wasn’t interactive. Labs were not working properly.,Make sessions more interactive.,1,Negative,Negative,Negative,Negative,Negative,Retail
+R055,Priya,Customer Analytics,Trainer skipped important topics and wasn’t interactive. Labs were not working properly.,Provide more real case studies.,2,Negative,Negative,Negative,Neutral,Negative,Retail
+R056,Anil,Digital Sales Enablement,Content was fine but lacked real-world examples. Infrastructure was neither bad nor great.,Make sessions more interactive.,3,Positive,Neutral,Neutral,Neutral,Neutral,Retail
+R057,Divya,E-Commerce,Course was not properly organized and systems failed frequently during labs.,Improve lab facilities.,1,Negative,Negative,Negative,Negative,Negative,Retail
+R058,Rahul,Retail Management,Trainer was fine but some topics were rushed. Course was okay but could include more hands-on work.,Provide more real case studies.,3,Neutral,Neutral,Neutral,Negative,Neutral,Retail
+R059,Aditi,Customer Analytics,Trainer skipped important topics and wasn’t interactive. Labs were not working properly.,Improve lab facilities.,1,Negative,Neutral,Negative,Negative,Negative,Retail
+R060,Kiran,CRM for Retail,Material was outdated and there was very little practical exposure. Infrastructure needs improvement.,Make sessions more interactive.,1,Negative,Negative,Negative,Negative,Negative,Retail
+R061,Aditi,CRM for Retail,Training was decent though labs were sometimes unavailable. Materials were satisfactory.,Make sessions more interactive.,3,Neutral,Neutral,Positive,Positive,Neutral,Retail
+R062,Aarav,Customer Analytics,Trainer was not engaging and course felt boring. Many sessions got cancelled.,Provide more real case studies.,2,Negative,Negative,Negative,Negative,Negative,Retail
+R063,Sanjay,E-Commerce,Trainer explained well but session timings were not consistent. Average experience overall.,Provide more real case studies.,3,Neutral,Neutral,Neutral,Negative,Neutral,Retail
+R064,Anil,Retail Management,Trainer skipped important topics and wasn’t interactive. Labs were not working properly.,Provide more real case studies.,1,Negative,Negative,Negative,Negative,Negative,Retail
+R065,Rashmi,CRM for Retail,Trainer was not engaging and course felt boring. Many sessions got cancelled.,Add more live projects.,1,Negative,Negative,Negative,Neutral,Negative,Retail
+R066,Anil,Digital Sales Enablement,Trainer explained well but session timings were not consistent. Average experience overall.,Make sessions more interactive.,3,Neutral,Neutral,Positive,Neutral,Neutral,Retail
+R067,Ravi,E-Commerce,Course was not properly organized and systems failed frequently during labs.,Include updated examples.,1,Negative,Negative,Negative,Negative,Negative,Retail
+R068,Rashmi,CRM for Retail,Material was outdated and there was very little practical exposure. Infrastructure needs improvement.,Add more live projects.,1,Negative,Negative,Negative,Negative,Negative,Retail
+R069,Aditi,Digital Sales Enablement,Material was outdated and there was very little practical exposure. Infrastructure needs improvement.,Include updated examples.,1,Negative,Negative,Neutral,Negative,Negative,Retail
+R070,Rahul,Customer Analytics,Trainer skipped important topics and wasn’t interactive. Labs were not working properly.,Make sessions more interactive.,2,Negative,Negative,Negative,Negative,Negative,Retail
+R071,Rashmi,CRM for Retail,Trainer was not engaging and course felt boring. Many sessions got cancelled.,Make sessions more interactive.,2,Negative,Negative,Negative,Negative,Negative,Retail
+R072,Neha,CRM for Retail,Material was outdated and there was very little practical exposure. Infrastructure needs improvement.,Include updated examples.,1,Negative,Negative,Negative,Negative,Negative,Retail
+R073,Aarav,Digital Sales Enablement,Material was outdated and there was very little practical exposure. Infrastructure needs improvement.,Add more live projects.,1,Negative,Negative,Negative,Negative,Negative,Retail
+R074,Meera,Digital Sales Enablement,Trainer skipped important topics and wasn’t interactive. Labs were not working properly.,Add more live projects.,1,Negative,Neutral,Negative,Negative,Negative,Retail
+R075,Neha,Retail Management,Trainer guided us patiently through each module. Classroom environment and materials were excellent.,Improve lab facilities.,4,Positive,Positive,Neutral,Positive,Positive,Retail
+R076,Ravi,Customer Analytics,Trainer skipped important topics and wasn’t interactive. Labs were not working properly.,Add more live projects.,2,Negative,Negative,Negative,Negative,Negative,Retail
+R077,Vivek,Retail Management,Faculty was knowledgeable and made complex topics easy to understand. Labs were good only and staff were supportive.,Include updated examples.,5,Positive,Positive,Positive,Positive,Positive,Retail
+R078,Aarav,Customer Analytics,Trainer was not engaging and course felt boring. Many sessions got cancelled.,Include updated examples.,1,Negative,Negative,Negative,Negative,Negative,Retail
+R079,Meera,Customer Analytics,Trainer skipped important topics and wasn’t interactive. Labs were not working properly.,Improve lab facilities.,1,Negative,Negative,Neutral,Negative,Negative,Retail
+R080,Rohan,CRM for Retail,Material was outdated and there was very little practical exposure. Infrastructure needs improvement.,Include updated examples.,2,Negative,Negative,Negative,Negative,Negative,Retail
+R081,Divya,E-Commerce,Material was outdated and there was very little practical exposure. Infrastructure needs improvement.,Improve lab facilities.,2,Negative,Negative,Negative,Negative,Negative,Retail
+R082,Rahul,CRM for Retail,Course was not properly organized and systems failed frequently during labs.,Include updated examples.,1,Negative,Negative,Neutral,Negative,Negative,Retail
+R083,Rashmi,CRM for Retail,Trainer was not engaging and course felt boring. Many sessions got cancelled.,Make sessions more interactive.,1,Negative,Negative,Neutral,Neutral,Negative,Retail
+R084,Isha,CRM for Retail,Material was outdated and there was very little practical exposure. Infrastructure needs improvement.,Add more live projects.,1,Negative,Negative,Negative,Negative,Negative,Retail
+R085,Rahul,CRM for Retail,Trainer skipped important topics and wasn’t interactive. Labs were not working properly.,Improve lab facilities.,1,Negative,Negative,Negative,Negative,Negative,Retail
+R086,Priya,CRM for Retail,Trainer guided us patiently through each module. Classroom environment and materials were excellent.,Add more live projects.,4,Positive,Positive,Positive,Positive,Positive,Retail
+R087,Meera,E-Commerce,Trainer was very cooperative and explained all concepts clearly. Labs were well maintained and sessions were interactive.,Make sessions more interactive.,4,Positive,Positive,Positive,Positive,Positive,Retail
+R088,Kavya,Retail Management,Great experience overall. The content was updated and trainers encouraged practical projects.,Add more live projects.,5,Positive,Positive,Positive,Positive,Positive,Retail
+R089,Meera,CRM for Retail,Trainer was fine but some topics were rushed. Course was okay but could include more hands-on work.,Improve lab facilities.,3,Neutral,Neutral,Neutral,Positive,Neutral,Retail
+R090,Sanjay,Retail Management,Trainer was very cooperative and explained all concepts clearly. Labs were well maintained and sessions were interactive.,Include updated examples.,4,Positive,Neutral,Positive,Positive,Positive,Retail
+R091,Aarav,E-Commerce,Training was decent though labs were sometimes unavailable. Materials were satisfactory.,Add more live projects.,3,Neutral,Neutral,Neutral,Neutral,Neutral,Retail
+R092,Vivek,E-Commerce,Trainer was not engaging and course felt boring. Many sessions got cancelled.,Provide more real case studies.,2,Negative,Negative,Negative,Negative,Negative,Retail
+R093,Divya,CRM for Retail,Faculty was knowledgeable and made complex topics easy to understand. Labs were good only and staff were supportive.,Include updated examples.,5,Positive,Positive,Positive,Positive,Positive,Retail
+R094,Rahul,Retail Management,Trainer skipped important topics and wasn’t interactive. Labs were not working properly.,Provide more real case studies.,1,Negative,Negative,Negative,Negative,Negative,Retail
+R095,Rahul,CRM for Retail,Trainer was not engaging and course felt boring. Many sessions got cancelled.,Include updated examples.,2,Negative,Negative,Neutral,Negative,Negative,Retail
+R096,Rahul,Customer Analytics,Trainer skipped important topics and wasn’t interactive. Labs were not working properly.,Improve lab facilities.,2,Negative,Negative,Negative,Negative,Negative,Retail
+R097,Rahul,Retail Management,Trainer skipped important topics and wasn’t interactive. Labs were not working properly.,Provide more real case studies.,2,Negative,Negative,Negative,Negative,Negative,Retail
+R098,Kiran,Retail Management,Course was not properly organized and systems failed frequently during labs.,Make sessions more interactive.,1,Negative,Negative,Negative,Negative,Negative,Retail
+R099,Abhinav,Digital Sales Enablement,Trainer was not engaging and course felt boring. Many sessions got cancelled.,Provide more real case studies.,2,Negative,Negative,Negative,Negative,Negative,Retail
+R100,Abhinav,Retail Management,Trainer skipped important topics and wasn’t interactive. Labs were not working properly.,Make sessions more interactive.,2,Neutral,Negative,Negative,Negative,Negative,Retail
+R101,Anil,CRM for Retail,Content was fine but lacked real-world examples. Infrastructure was neither bad nor great.,Provide more real case studies.,3,Neutral,Neutral,Neutral,Neutral,Neutral,Retail
+R102,Divya,CRM for Retail,Trainer skipped important topics and wasn’t interactive. Labs were not working properly.,Add more live projects.,1,Negative,Negative,Negative,Negative,Negative,Retail
+R103,Rahul,Customer Analytics,Trainer was very cooperative and explained all concepts clearly. Labs were well maintained and sessions were interactive.,Provide more real case studies.,4,Neutral,Positive,Positive,Positive,Positive,Retail
+R104,Divya,Retail Management,Trainer skipped important topics and wasn’t interactive. Labs were not working properly.,Improve lab facilities.,2,Negative,Negative,Negative,Negative,Negative,Retail
+R105,Sanjay,E-Commerce,Trainer guided us patiently through each module. Classroom environment and materials were excellent.,Include updated examples.,4,Positive,Positive,Positive,Positive,Positive,Retail
+R106,Vivek,Retail Management,Course was not properly organized and systems failed frequently during labs.,Include updated examples.,2,Negative,Negative,Negative,Neutral,Negative,Retail
+R107,Aditi,Digital Sales Enablement,Faculty was knowledgeable and made complex topics easy to understand. Labs were good only and staff were supportive.,Make sessions more interactive.,5,Positive,Positive,Neutral,Positive,Positive,Retail
+R108,Anil,CRM for Retail,Trainer guided us patiently through each module. Classroom environment and materials were excellent.,Provide more real case studies.,5,Positive,Positive,Positive,Positive,Positive,Retail
+R109,Kavya,Digital Sales Enablement,Faculty was knowledgeable and made complex topics easy to understand. Labs were good only and staff were supportive.,Include updated examples.,4,Positive,Positive,Neutral,Positive,Positive,Retail
+R110,Rashmi,Retail Management,Trainer guided us patiently through each module. Classroom environment and materials were excellent.,Add more live projects.,5,Positive,Positive,Positive,Positive,Positive,Retail
+R111,Divya,E-Commerce,Material was outdated and there was very little practical exposure. Infrastructure needs improvement.,Include updated examples.,1,Negative,Negative,Negative,Negative,Negative,Retail
+R112,Priya,Customer Analytics,Training was decent though labs were sometimes unavailable. Materials were satisfactory.,Make sessions more interactive.,3,Neutral,Neutral,Neutral,Neutral,Neutral,Retail
+R113,Aditi,E-Commerce,Course was not properly organized and systems failed frequently during labs.,Add more live projects.,2,Neutral,Negative,Negative,Negative,Negative,Retail
+R114,Abhinav,Digital Sales Enablement,Trainer guided us patiently through each module. Classroom environment and materials were excellent.,Include updated examples.,5,Positive,Positive,Positive,Positive,Positive,Retail
+R115,Priya,CRM for Retail,Trainer was not engaging and course felt boring. Many sessions got cancelled.,Make sessions more interactive.,2,Negative,Negative,Neutral,Negative,Negative,Retail
+R116,Rashmi,Retail Management,Training was decent though labs were sometimes unavailable. Materials were satisfactory.,Add more live projects.,3,Neutral,Neutral,Neutral,Neutral,Neutral,Retail
+R117,Neha,E-Commerce,Trainer was not engaging and course felt boring. Many sessions got cancelled.,Include updated examples.,2,Negative,Negative,Negative,Negative,Negative,Retail
+R118,Nisha,Retail Management,Trainer was not engaging and course felt boring. Many sessions got cancelled.,Make sessions more interactive.,1,Neutral,Negative,Negative,Neutral,Negative,Retail
+R119,Priya,Retail Management,Course was not properly organized and systems failed frequently during labs.,Add more live projects.,1,Negative,Negative,Negative,Negative,Negative,Retail
+R120,Neha,CRM for Retail,Trainer explained well but session timings were not consistent. Average experience overall.,Make sessions more interactive.,3,Neutral,Neutral,Negative,Neutral,Neutral,Retail
+R121,Nisha,Retail Management,Course was not properly organized and systems failed frequently during labs.,Add more live projects.,1,Negative,Negative,Negative,Negative,Negative,Retail
+R122,Gaurav,Retail Management,Trainer was not engaging and course felt boring. Many sessions got cancelled.,Provide more real case studies.,2,Neutral,Negative,Neutral,Negative,Negative,Retail
+R123,Priya,CRM for Retail,Course was not properly organized and systems failed frequently during labs.,Improve lab facilities.,1,Negative,Negative,Negative,Negative,Negative,Retail
+R124,Priya,E-Commerce,Trainer skipped important topics and wasn’t interactive. Labs were not working properly.,Improve lab facilities.,1,Neutral,Negative,Negative,Negative,Negative,Retail
+R125,Gaurav,E-Commerce,Material was outdated and there was very little practical exposure. Infrastructure needs improvement.,Include updated examples.,1,Negative,Neutral,Negative,Negative,Negative,Retail
+R126,Divya,Retail Management,Content was fine but lacked real-world examples. Infrastructure was neither bad nor great.,Add more live projects.,3,Neutral,Neutral,Neutral,Neutral,Neutral,Retail
+R127,Isha,Customer Analytics,Course was not properly organized and systems failed frequently during labs.,Include updated examples.,1,Negative,Negative,Negative,Negative,Negative,Retail
+R128,Divya,Customer Analytics,Course was not properly organized and systems failed frequently during labs.,Provide more real case studies.,1,Negative,Neutral,Negative,Negative,Negative,Retail
+R129,Divya,E-Commerce,Course was not properly organized and systems failed frequently during labs.,Provide more real case studies.,1,Negative,Negative,Negative,Negative,Negative,Retail
+R130,Rashmi,Digital Sales Enablement,Course was not properly organized and systems failed frequently during labs.,Add more live projects.,2,Negative,Negative,Negative,Negative,Negative,Retail
+R131,Divya,E-Commerce,Trainer skipped important topics and wasn’t interactive. Labs were not working properly.,Make sessions more interactive.,2,Negative,Negative,Negative,Negative,Negative,Retail
+R132,Divya,Customer Analytics,Material was outdated and there was very little practical exposure. Infrastructure needs improvement.,Make sessions more interactive.,1,Negative,Negative,Negative,Negative,Negative,Retail
+R133,Abhinav,Customer Analytics,Faculty was knowledgeable and made complex topics easy to understand. Labs were good only and staff were supportive.,Include updated examples.,5,Positive,Positive,Positive,Positive,Positive,Retail
+R134,Rashmi,Retail Management,Trainer skipped important topics and wasn’t interactive. Labs were not working properly.,Add more live projects.,1,Negative,Negative,Negative,Negative,Negative,Retail
+R135,Vivek,CRM for Retail,Trainer skipped important topics and wasn’t interactive. Labs were not working properly.,Add more live projects.,2,Neutral,Negative,Negative,Negative,Negative,Retail
+R136,Nisha,Digital Sales Enablement,Trainer skipped important topics and wasn’t interactive. Labs were not working properly.,Improve lab facilities.,1,Negative,Negative,Negative,Neutral,Negative,Retail
+R137,Aditi,E-Commerce,Trainer was not engaging and course felt boring. Many sessions got cancelled.,Provide more real case studies.,2,Negative,Negative,Negative,Negative,Negative,Retail
+R138,Meera,E-Commerce,Trainer was not engaging and course felt boring. Many sessions got cancelled.,Include updated examples.,1,Negative,Negative,Negative,Negative,Negative,Retail
+R139,Kiran,CRM for Retail,Material was outdated and there was very little practical exposure. Infrastructure needs improvement.,Add more live projects.,2,Neutral,Negative,Negative,Negative,Negative,Retail
+R140,Divya,Digital Sales Enablement,Trainer was fine but some topics were rushed. Course was okay but could include more hands-on work.,Add more live projects.,3,Neutral,Neutral,Negative,Neutral,Neutral,Retail
+R141,Neha,E-Commerce,Trainer skipped important topics and wasn’t interactive. Labs were not working properly.,Make sessions more interactive.,2,Negative,Negative,Negative,Negative,Negative,Retail
+R142,Rahul,Customer Analytics,Trainer skipped important topics and wasn’t interactive. Labs were not working properly.,Add more live projects.,2,Negative,Negative,Negative,Neutral,Negative,Retail
+R143,Aarav,E-Commerce,Great experience overall. The content was updated and trainers encouraged practical projects.,Improve lab facilities.,5,Neutral,Positive,Positive,Positive,Positive,Retail
+R144,Anil,Digital Sales Enablement,Course was not properly organized and systems failed frequently during labs.,Provide more real case studies.,2,Negative,Negative,Negative,Negative,Negative,Retail
+R145,Sneha,E-Commerce,Content was fine but lacked real-world examples. Infrastructure was neither bad nor great.,Improve lab facilities.,3,Positive,Negative,Neutral,Negative,Neutral,Retail
+R146,Anil,E-Commerce,Trainer was not engaging and course felt boring. Many sessions got cancelled.,Make sessions more interactive.,1,Negative,Negative,Negative,Negative,Negative,Retail
+R147,Anil,Customer Analytics,Material was outdated and there was very little practical exposure. Infrastructure needs improvement.,Include updated examples.,2,Negative,Negative,Neutral,Negative,Negative,Retail
+R148,Rashmi,Customer Analytics,Training was decent though labs were sometimes unavailable. Materials were satisfactory.,Add more live projects.,3,Neutral,Neutral,Neutral,Neutral,Neutral,Retail
+R149,Meera,Customer Analytics,Trainer skipped important topics and wasn’t interactive. Labs were not working properly.,Add more live projects.,2,Negative,Negative,Negative,Negative,Negative,Retail
+R150,Meera,Customer Analytics,Content was fine but lacked real-world examples. Infrastructure was neither bad nor great.,Improve lab facilities.,3,Positive,Positive,Neutral,Neutral,Neutral,Retail
